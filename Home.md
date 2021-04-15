@@ -64,8 +64,7 @@ source devel/setup.bash
 roslaunch neor_mini display_gazebo_sensors.launch
 ```
 
-<img src="https://github.com/COONEO/neor_mini/pictures/neor_mini_gazebo_sensors.png" style="zoom:150%;" />
-
+![](https://github.com/COONEO/neor_mini/pictures/neor_mini_gazebo_sensors.png)
 
 
 Step 3: launch steer_mini_gazebo's launch file. visualize the urdf in Gazebo and try to control neor_mini .
