@@ -1,5 +1,6 @@
 
 # Neor mini Simulation Tutorials
+[https://github.com/COONEO/neor_mini.git](neor_mini)
 
 ![](https://github.com/COONEO/neor_mini/pictures/neor_mini_gazebo.png)
 
